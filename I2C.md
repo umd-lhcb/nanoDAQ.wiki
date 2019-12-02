@@ -26,4 +26,4 @@ The definition is in `src/GbtI2C.c`. We see that:
 * SCL mode: `tmp[9]` (typically unused. Default to `0`)
 * Filename: `tmp[10]`
 
-If _Filename_ is not provided, the data will be read from `address[128]` ?????????
+If _Filename_ is not provided, the data will be read from `&address[128]`. Recall that the input format is `C:128;C`, so the first char array will be exactly 128 bit long, and the second char array is the actual data. The `address` parameter is the concatenation of the two.
