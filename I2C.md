@@ -5,8 +5,16 @@ Service 26017 : Type of service = 1 name = Gbt/UMDlab/SrvcI2CRead, format = I:1;
 Service 24492 : Type of service = 2 name = Gbt/UMDlab/CmndI2COperation, format = C:128;C
 ```
 
+## I2C operation modes
+* 0: `OPERATION_WRITE`
+* 1: `OPERATION_READ`
+* 2: `OPERATION_WRITE_READ`
+* 3: `OPERATION_ACTIVATE_CH`
+* 4: `OPERATION_DEACTIVATE_CH`
+
 ## `CmndI2COperation`
 The definition is in `src/GbtI2C.c`. We see that:
+* Operation mode: `tmp[0]`
 * Bus: `tmp[3]`.
 * Address: `tmp[4]`.
 * Subaddress: `tmp[5]`
