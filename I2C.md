@@ -15,6 +15,8 @@ Service 24492 : Type of service = 2 name = Gbt/UMDlab/CmndI2COperation, format =
 ## `CmndI2COperation`
 The definition is in `src/GbtI2C.c`. We see that:
 * Operation mode: `tmp[0]`
+* GBT: `tmp[1]`
+* SCA: `tmp[2]`
 * Bus: `tmp[3]`.
 * Address: `tmp[4]`.
 * Subaddress: `tmp[5]`
@@ -24,4 +26,4 @@ The definition is in `src/GbtI2C.c`. We see that:
 * SCL mode: `tmp[9]` (typically unused. Default to `0`)
 * Filename: `tmp[10]`
 
-If _Filename_ is not provided, the data will be read from `address[128]`, which is the message.
+If _Filename_ is not provided, the data will be read from `address[128]` ?????????
