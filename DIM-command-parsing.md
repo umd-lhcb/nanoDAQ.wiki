@@ -1,5 +1,9 @@
 All the parsers are defined in `src/GbtCommon.c`.
 
+## Constants
+* `MAX_SETTINGS`: 16
+* `MAX_PARAMETER_SIZE`: 100
+
 ## `parseOpPars`
 ```c
 int parseOpPars(REGISTER_SETTINGS_STRUCT *reg, char *address, U8 (*tmp)[MAX_PARAMETER_SIZE])
