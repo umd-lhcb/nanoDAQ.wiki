@@ -5,6 +5,16 @@ All the parsers are defined in `src/GbtCommon.c`.
 * `MAX_PARAMETER_SIZE`: 100
 
 ## `parseOpPars`
+Observations:
+* `address` is the actual command message sent by the GBT client.
+* Each field in the command is separated by `,` of end of string.
+* According to the DIM specification, at the end of each string, manual
+  termination is needed with `\0`. Here it's not needed because the parser
+  automatically append that.
+* The two-dimensional parsed command array `tmp` starts with 0.
+* The GBT ID is in `tmp[1]`.
+* The SCA ID is in `tmp[2]`.
+
 ```c
 int parseOpPars(REGISTER_SETTINGS_STRUCT *reg, char *address, U8 (*tmp)[MAX_PARAMETER_SIZE])
 {
