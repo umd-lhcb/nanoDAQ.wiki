@@ -1,0 +1,1 @@
+From MiniDAQ **GBT Client**, the error code is retrieved by `fwGbt_I2CRead`.
