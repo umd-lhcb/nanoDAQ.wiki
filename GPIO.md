@@ -5,7 +5,7 @@ Service 13020 : Type of service = 1 name = Gbt/UMDlab/SrvcGPIORead, format = I:1
 Service 23146 : Type of service = 1 name = Gbt/UMDlab/SrvcGPIOWrite, format = I:1
 ```
 
-## I2C operation modes
+## GPIO operation modes
 * 0: `OPERATION_WRITE`
 * 1: `OPERATION_READ`
 * 2: `OPERATION_WRITE_READ`
