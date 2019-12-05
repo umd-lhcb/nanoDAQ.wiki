@@ -5,13 +5,6 @@ Service 26017 : Type of service = 1 name = Gbt/UMDlab/SrvcI2CRead, format = I:1;
 Service 24492 : Type of service = 2 name = Gbt/UMDlab/CmndI2COperation, format = C:128;C
 ```
 
-## I2C operation modes
-* 0: `OPERATION_WRITE`
-* 1: `OPERATION_READ`
-* 2: `OPERATION_WRITE_READ`
-* 3: `OPERATION_ACTIVATE_CH`
-* 4: `OPERATION_DEACTIVATE_CH`
-
 ## `CmndI2COperation`
 The definition is in `src/GbtI2C.c`. We see that:
 * Operation mode: `tmp[0]`
@@ -25,5 +18,7 @@ The definition is in `src/GbtI2C.c`. We see that:
 * I2C freqeuncy: `tmp[8]`
 * SCL mode: `tmp[9]` (typically unused. Default to `0`)
 * Filename: `tmp[10]`
+
+The **Operation mode** is common to all SCA operations.
 
 If _Filename_ is not provided, the data will be read from `&address[128]`. Recall that the input format is `C:128;C`, so the first char array will be exactly 128 bit long, and the second char array is the actual data. The `address` parameter is the concatenation of the two.
