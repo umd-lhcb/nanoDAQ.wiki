@@ -4,6 +4,7 @@
 ## GBT server interface
 * [[I2C]]
 * [[GPIO]]
+* [[FPGA registers]]
 * [[Operation status]]
 
 ## GBT server internal
